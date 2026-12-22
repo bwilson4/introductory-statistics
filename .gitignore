@@ -1,0 +1,7 @@
+output/
+generated-assets/
+.cache/
+.DS_Store
+Thumbs.db
+logs/
+.vscode/

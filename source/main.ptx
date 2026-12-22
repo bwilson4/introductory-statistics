@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+
+<xi:include href="docinfo.ptx"/>
+
+<article xml:id="document" label="document">
+
+<title>Introductory Statistics: Green Edition</title>
+
+<xi:include href="chapter01.ptx"/>
+
+</article>
+</pretext>

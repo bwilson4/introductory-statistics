@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<publication>
+  <numbering>
+    <figures distinct="yes"/>
+</numbering>
+  <source>
+    <directories generated="../generated-assets"/>
+  </source>
+
+  <html embed-button="yes" visibility="unlisted">
+    <css theme="default-modern"
+     palette="greens"
+     primary-color="#004d43"
+     secondary-color="#347a3a"/>
+    <resources host="cdn" css-host="local"/>
+    <brandlogo source="pretext-plus/icon.svg" url="https://pretext.plus"/>
+  </html>
+</publication>
