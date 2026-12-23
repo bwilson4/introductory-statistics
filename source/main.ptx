@@ -1,13 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
+
 <pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <xi:include href="docinfo.ptx"/>
+  <book xml:id="document">
+    <title>Introductory Statistics: Green Edition</title>
 
-<xi:include href="docinfo.ptx"/>
+    <frontmatter>
+      <bibinfo>
+        <author>
+          <personname>Barbara Illowsky</personname>
+          <institution>De Anza College</institution>
+        </author>
 
-<article xml:id="document" label="document">
+        <author>
+          <personname>Susan Dean</personname>
+          <institution>De Anza College</institution>
+        </author>
 
-<title>Introductory Statistics: Green Edition</title>
+        <credit>
+          <title>Green Edition revision</title>
 
-<xi:include href="chapter01.ptx"/>
+          <author>
+            <personname>Sarah Cotter Blanset</personname>
+            <institution>Stevenson University</institution>
+          </author>
+        </credit>
 
-</article>
+        <credit>
+          <title>PreTeXt online edition and additional materials</title>
+
+          <author>
+            <personname>Benjamin Wilson</personname>
+            <institution>Stevenson University</institution>
+          </author>
+        </credit>
+        <edition>Online PreTeXt Edition</edition>
+      </bibinfo>
+
+      <titlepage>
+        <titlepage-items/>
+      </titlepage>
+
+      <preface>
+        <title>Preface</title>
+
+        <p>
+          This online edition of <em>Introductory Statistics: Green Edition</em>
+          was developed to make the textbook more accessible and easier to use
+          in an online format.
+          The original Green Edition was adapted from
+          <em>Introductory Statistics</em>, published by OpenStax in 2013, and
+          revised by Sarah Cotter Blanset at Stevenson University in Spring
+          2024.
+        </p>
+
+        <p>
+          The transition to PreTeXt provides an online format with improved
+          navigation and accessibility.
+          As part of this process, the text has also been updated with
+          additional exercises, images, and occasional wording revisions to
+          support student learning.
+        </p>
+      </preface>
+    </frontmatter>
+
+    <xi:include href="chapter01.ptx"/>
+  </book>
 </pretext>
