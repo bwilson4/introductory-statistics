@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette: greens                       *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Sampling</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-2 { system: extends decimal; prefix: ''; suffix: '. '; }
+</style>
+<script type="module">import { startMathJax } from 'https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.59/dist/_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Introductory Statistics: Green Edition">
+<meta property="og:title" content="Introductory Statistics: Green Edition">
+<meta property="book:title" content="Introductory Statistics: Green Edition">
+<meta name="twitter:card" content="summary">
+<script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.59/dist/_static/pretext/js/jquery.min.js"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.59/dist/_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.59/dist/_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = '8.4.5';
+</script>
+<!--*** Runestone Services ***-->
+<script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.59/dist/_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.59/dist/_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.59/dist/_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.59/dist/_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.59/dist/_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.59/dist/_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner">
+<a id="logo-link" class="logo-link" target="_blank" href="https://pretext.plus"><img src="external/pretext-plus/icon.svg" alt="Logo image"></a><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="document.html"><span class="title">Introductory Statistics: Green Edition</span></a></div>
+<p class="byline">Barbara Illowsky, Susan Dean</p>
+</div>
+</div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-embed-button" class="ptx-embed-button button" title="Embed this page"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe86f;</span><span class="name">Embed</span></button><dialog class="ptx-dialog ptx-embed-popup" id="ptx-embed-popup"><div class="ptx-embed-popup-controls">
+<p>Copy the code below to embed this page in your own website or LMS page.</p>
+<button class="ptx-embed-close-button button" id="ptx-embed-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-embed-code-container">
+<textarea class="ptx-embed-code-textbox" id="ptx-embed-code-textbox" readonly aria-label="Embed"><iframe src="https://example.com/embed" width="100%" height="1000"></iframe></textarea><button autofocus="autofocus" class="ptx-embed-copy-button button" id="ptx-embed-copy-button" title="Copy"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe14d;</span><span class="name">Copy</span></button>
+</div></dialog><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="data-sampling-variation.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="sampling-data.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="frequency-tables.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="document-2.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul id="ptx-toc-group-document-2" class="structural toc-item-list"><li class="toc-item toc-preface"><div class="toc-title-box"><a href="document-2-3.html" class="internal"><span class="title">Preface</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="sampling-data.html" class="internal"><span class="codenumber">1</span> <span class="title">Sampling and Data</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-sampling-data">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sampling-data-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="definitions.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Definitions of Key Terms</span></a></div>
+<ul id="ptx-toc-group-definitions" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="definitions.html#probability" class="internal"><span class="codenumber">1.1.1</span> <span class="title">Probability</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="definitions.html#key-terms" class="internal"><span class="codenumber">1.1.2</span> <span class="title">Key Terms</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="data-sampling-variation.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Data, Sampling, and Variation in Data and Sampling</span></a></div>
+<ul id="ptx-toc-group-data-sampling-variation" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="data-sampling-variation.html#variation-in-data" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Variation in Data</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sampling.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Sampling</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sampling">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sampling.html#simple-random-samples" class="internal"><span class="codenumber">1.3.1</span> <span class="title">Simple Random Samples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sampling.html#stratified-samples" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Stratified Samples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sampling.html#cluster-samples" class="internal"><span class="codenumber">1.3.3</span> <span class="title">Cluster Samples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sampling.html#systematic-samples" class="internal"><span class="codenumber">1.3.4</span> <span class="title">Systematic Samples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sampling.html#non-random-sampling" class="internal"><span class="codenumber">1.3.5</span> <span class="title">Non-Random Sampling Methods</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sampling.html#sampling-with-replacement" class="internal"><span class="codenumber">1.3.6</span> <span class="title">Sampling With and Without Replacement</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sampling.html#variation-in-sampling" class="internal"><span class="codenumber">1.3.7</span> <span class="title">Variation in Sampling</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sampling.html#issues-related-to-sampling" class="internal"><span class="codenumber">1.3.8</span> <span class="title">Issues Related to Sampling</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="frequency-tables.html" class="internal"><span class="codenumber">1.4</span> <span class="title">Frequency and Frequency Tables</span></a></div>
+<ul id="ptx-toc-group-frequency-tables" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="frequency-tables.html#rounding-answers" class="internal"><span class="codenumber">1.4.1</span> <span class="title">Rounding Answers</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="frequency-tables.html#frequency" class="internal"><span class="codenumber">1.4.2</span> <span class="title">Frequency</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="experimental-design-ethics.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Experimental Design and Ethics</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="chapter-1-exercises.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="chapter-1-key-terms.html" class="internal"><span class="codenumber">1.7</span> <span class="title">Key Terms</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sampling">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Sampling</span>
+</h1>
+<div class="para" id="sampling-2">Gathering information about an entire population often costs too much or is logistically impossible. Instead, we use a sample of the population. A sample should have the same characteristics as the population it is representing. A recurring issue in choosing a sample is <dfn class="terminology">sampling bias</dfn>, in which some members of the population are not as likely to be chosen as others. When sampling bias occurs, we may draw incorrect conclusions about the population that is being studied. In order to avoid sampling bias, statisticians typically use <dfn class="terminology">random sampling</dfn>, in which some method of randomization is used to select the sample from among the population. In each form of random sampling, each member of a population initially has an equal chance of being selected for the sample. Each method has pros and cons, and we will discuss several here. Throughout, we will refer to the size of a sample as <span class="process-math">\(n\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sampling-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<section class="subsection" id="simple-random-samples">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Simple Random Samples</span>
+</h2>
+<div class="para" id="simple-random-samples-2">The easiest method to describe is called a <dfn class="terminology">simple random sample</dfn> (SRS). When choosing a simple random sample, each individual from the population is equally likely to be chosen for the sample, and any group of <span class="process-math">\(n\)</span> individuals is equally likely to be chosen as the sample. In other words, each sample of the same size has an equal chance of being selected.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="simple-random-samples-3">For example, suppose Lisa wants to form a four-person study group (herself and three other people) from her pre-calculus class, which has 31 members not including Lisa. To choose a simple random sample of size three from the other members of her class, Lisa could put all 31 names in a hat, shake the hat, close her eyes, and pick out three names.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="simple-random-samples-4">A more technological way is for Lisa to first list the last names of the members of her class together with a two-digit number, as in <a href="sampling.html#table-class-roster" class="xref" data-knowl="./knowl/xref/table-class-roster.html" data-reveal-label="Reveal" data-close-label="Close" title="Table 1.3.1">Table 1.3.1</a>:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="table table-like" id="table-class-roster"><figcaption><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Table 1.3.1"><a tabindex="-1" href="#table-class-roster" title="Copy heading and permalink for Table 1.3.1" aria-label="Copy heading and permalink for Table 1.3.1">🔗</a></div></figcaption><div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">ID</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Name</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">ID</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Name</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">ID</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Name</th>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">00</td>
+<td class="l m b0 r0 l0 t0 lines">Anselmo</td>
+<td class="l m b0 r0 l0 t0 lines">11</td>
+<td class="l m b0 r0 l0 t0 lines">King</td>
+<td class="l m b0 r0 l0 t0 lines">21</td>
+<td class="l m b0 r0 l0 t0 lines">Roquero</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">01</td>
+<td class="l m b0 r0 l0 t0 lines">Bautista</td>
+<td class="l m b0 r0 l0 t0 lines">12</td>
+<td class="l m b0 r0 l0 t0 lines">Legeny</td>
+<td class="l m b0 r0 l0 t0 lines">22</td>
+<td class="l m b0 r0 l0 t0 lines">Roth</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">02</td>
+<td class="l m b0 r0 l0 t0 lines">Bayani</td>
+<td class="l m b0 r0 l0 t0 lines">13</td>
+<td class="l m b0 r0 l0 t0 lines">Lundquist</td>
+<td class="l m b0 r0 l0 t0 lines">23</td>
+<td class="l m b0 r0 l0 t0 lines">Rowell</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">03</td>
+<td class="l m b0 r0 l0 t0 lines">Cheng</td>
+<td class="l m b0 r0 l0 t0 lines">14</td>
+<td class="l m b0 r0 l0 t0 lines">Macierz</td>
+<td class="l m b0 r0 l0 t0 lines">24</td>
+<td class="l m b0 r0 l0 t0 lines">Salangsang</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">04</td>
+<td class="l m b0 r0 l0 t0 lines">Cuarismo</td>
+<td class="l m b0 r0 l0 t0 lines">15</td>
+<td class="l m b0 r0 l0 t0 lines">Motogawa</td>
+<td class="l m b0 r0 l0 t0 lines">25</td>
+<td class="l m b0 r0 l0 t0 lines">Slade</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">05</td>
+<td class="l m b0 r0 l0 t0 lines">Cuningham</td>
+<td class="l m b0 r0 l0 t0 lines">16</td>
+<td class="l m b0 r0 l0 t0 lines">Okimoto</td>
+<td class="l m b0 r0 l0 t0 lines">26</td>
+<td class="l m b0 r0 l0 t0 lines">Stratcher</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">06</td>
+<td class="l m b0 r0 l0 t0 lines">Fontecha</td>
+<td class="l m b0 r0 l0 t0 lines">17</td>
+<td class="l m b0 r0 l0 t0 lines">Patel</td>
+<td class="l m b0 r0 l0 t0 lines">27</td>
+<td class="l m b0 r0 l0 t0 lines">Tallai</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">07</td>
+<td class="l m b0 r0 l0 t0 lines">Hong</td>
+<td class="l m b0 r0 l0 t0 lines">18</td>
+<td class="l m b0 r0 l0 t0 lines">Price</td>
+<td class="l m b0 r0 l0 t0 lines">28</td>
+<td class="l m b0 r0 l0 t0 lines">Tran</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">08</td>
+<td class="l m b0 r0 l0 t0 lines">Hoobler</td>
+<td class="l m b0 r0 l0 t0 lines">19</td>
+<td class="l m b0 r0 l0 t0 lines">Quizon</td>
+<td class="l m b0 r0 l0 t0 lines">29</td>
+<td class="l m b0 r0 l0 t0 lines">Wai</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">09</td>
+<td class="l m b0 r0 l0 t0 lines">Jiao</td>
+<td class="l m b0 r0 l0 t0 lines">20</td>
+<td class="l m b0 r0 l0 t0 lines">Reyes</td>
+<td class="l m b0 r0 l0 t0 lines">30</td>
+<td class="l m b0 r0 l0 t0 lines">Wood</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines">Khan</td>
+<td class="l m b0 r0 l0 t0 lines"></td>
+<td class="l m b0 r0 l0 t0 lines"></td>
+<td class="l m b0 r0 l0 t0 lines"></td>
+<td class="l m b0 r0 l0 t0 lines"></td>
+</tr>
+</table></div>
+</figure>
+<div class="para" id="simple-random-samples-6">Lisa can use a random number generator on a calculator or computer to generate three random integers between 0 and 30. For instance, if the numbers chosen are 21, 26, and 4, she will include in the simple random sample the students Roquero, Stratcher, and Cuarismo.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<section class="paragraphs" id="simple-random-samples-7"><h3 class="heading"><span class="title">Generating Random Numbers.</span></h3>
+<section class="paragraphs" id="simple-random-samples-7-2"><h4 class="heading"><span class="title">Using the TI-83/84.</span></h4>
+<div class="para" id="simple-random-samples-7-2-2">To generate three random integers between 0 and 30:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="decimal" id="simple-random-samples-7-2-3">
+<li id="simple-random-samples-7-2-3-1">
+<div class="para" id="simple-random-samples-7-2-3-1-1">Press <code class="code-inline tex2jax_ignore">MATH</code>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#simple-random-samples-7-2-3-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="simple-random-samples-7-2-3-2">
+<div class="para" id="simple-random-samples-7-2-3-2-1">Arrow over to <code class="code-inline tex2jax_ignore">PROB</code>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-2-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#simple-random-samples-7-2-3-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="simple-random-samples-7-2-3-3">
+<div class="para" id="simple-random-samples-7-2-3-3-1">Select <code class="code-inline tex2jax_ignore">5:randInt(</code>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-2-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#simple-random-samples-7-2-3-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="simple-random-samples-7-2-3-4">
+<div class="para" id="simple-random-samples-7-2-3-4-1">Enter <code class="code-inline tex2jax_ignore">0</code> for the lower bound, <code class="code-inline tex2jax_ignore">30</code> for the upper bound, and <code class="code-inline tex2jax_ignore">3</code> for <code class="code-inline tex2jax_ignore">n</code> (the number of random integers to generate).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-2-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#simple-random-samples-7-2-3-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="simple-random-samples-7-2-3-5">
+<div class="para" id="simple-random-samples-7-2-3-5-1">Select <code class="code-inline tex2jax_ignore">Paste</code> and press <code class="code-inline tex2jax_ignore">ENTER</code>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-2-3-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#simple-random-samples-7-2-3-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+<li id="simple-random-samples-7-2-3-6">
+<div class="para" id="simple-random-samples-7-2-3-6-1">The calculator will generate three random integers between 0 and 30. If a number is repeated, generate another number until you have three different numbers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-2-3-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 6"><a tabindex="-1" href="#simple-random-samples-7-2-3-6" title="Copy heading and permalink for Item 6" aria-label="Copy heading and permalink for Item 6">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Using the TI-83/84"><a tabindex="-1" href="#simple-random-samples-7-2" title="Copy heading and permalink for Paragraphs: Using the TI-83/84" aria-label="Copy heading and permalink for Paragraphs: Using the TI-83/84">🔗</a></div>
+</section>
+<figure class="figure figure-like" id="fig-randint-command"><div class="image-box" style="width: 65%; margin-left: 17.5%; margin-right: 17.5%;"><img src="external/randint-command.png" class="contained" alt="Calculator screen showing the randInt command with fields for the lower bound, upper bound, and number of integers."></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Using the randInt command<div class="autopermalink" aria-hidden="true" data-description="Figure 1.3.2"><a tabindex="-1" href="#fig-randint-command" title="Copy heading and permalink for Figure 1.3.2" aria-label="Copy heading and permalink for Figure 1.3.2">🔗</a></div></figcaption>
+</figure>
+<section class="paragraphs" id="simple-random-samples-7-4"><h4 class="heading"><span class="title">Using Excel.</span></h4>
+<div class="para" id="simple-random-samples-7-4-2">Excel offers two ways to generate random integers. Both methods generate new numbers whenever the worksheet recalculates.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="simple-random-samples-7-4-3">
+<em class="emphasis">Option 1: RANDBETWEEN</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="simple-random-samples-7-4-4">In an empty cell, enter the formula <code class="code-inline tex2jax_ignore">=RANDBETWEEN(bottom,top)</code>, replacing <code class="code-inline tex2jax_ignore">bottom</code> and <code class="code-inline tex2jax_ignore">top</code> with the smallest and largest possible values. For example, to generate a random integer between 0 and 30, enter <code class="code-inline tex2jax_ignore">=RANDBETWEEN(0,30)</code>. To generate additional random integers, enter the formula in additional cells.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-excel-random-1"><div class="image-box" style="width: 65%; margin-left: 17.5%; margin-right: 17.5%;"><img src="external/excel_rand_1.png" class="contained" alt="Excel worksheet showing the RANDBETWEEN formula."></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Generating random numbers with RANDBETWEEN<div class="autopermalink" aria-hidden="true" data-description="Figure 1.3.3"><a tabindex="-1" href="#fig-excel-random-1" title="Copy heading and permalink for Figure 1.3.3" aria-label="Copy heading and permalink for Figure 1.3.3">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="simple-random-samples-7-4-6">
+<em class="emphasis">Option 2: RANDARRAY</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-4-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="simple-random-samples-7-4-7">If you have a newer version of Excel (Excel 2021 or later), you can use <code class="code-inline tex2jax_ignore">RANDARRAY</code> to generate several random integers at once. Enter the formula <code class="code-inline tex2jax_ignore">=RANDARRAY(n,1,bottom,top,TRUE)</code>, replacing <code class="code-inline tex2jax_ignore">n</code> with the number of random integers you want and <code class="code-inline tex2jax_ignore">bottom</code> and <code class="code-inline tex2jax_ignore">top</code> with the smallest and largest possible values. For example, <code class="code-inline tex2jax_ignore">=RANDARRAY(3,1,0,30,TRUE)</code> generates three random integers between 0 and 30. The results will automatically fill the cells below the formula.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-4-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-excel-random-2"><div class="image-box" style="width: 65%; margin-left: 17.5%; margin-right: 17.5%;"><img src="external/excel_rand_2.png" class="contained" alt="Excel worksheet showing the RANDARRAY formula and the resulting random integers."></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Generating random numbers with RANDARRAY<div class="autopermalink" aria-hidden="true" data-description="Figure 1.3.4"><a tabindex="-1" href="#fig-excel-random-2" title="Copy heading and permalink for Figure 1.3.4" aria-label="Copy heading and permalink for Figure 1.3.4">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="simple-random-samples-7-4-9">Remember that both formulas generate new numbers whenever Excel recalculates the worksheet. If a number is repeated, generate another number until you have the required number of different individuals in your sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-4-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Using Excel"><a tabindex="-1" href="#simple-random-samples-7-4" title="Copy heading and permalink for Paragraphs: Using Excel" aria-label="Copy heading and permalink for Paragraphs: Using Excel">🔗</a></div>
+</section>
+<section class="paragraphs" id="simple-random-samples-7-5"><h4 class="heading"><span class="title">Using RANDOM.ORG.</span></h4>
+<div class="para" id="simple-random-samples-7-5-2">Another option is to use <a class="external" href="https://www.random.org/integers/" target="_blank">RANDOM.ORG’s Integer Generator</a>. Enter the number of random integers you want to generate, along with the minimum and maximum values. For example, to generate three integers between 0 and 30, enter 3 as the number of integers, 0 as the minimum, and 30 as the maximum. Then click the button to generate your numbers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-5-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="simple-random-samples-7-5-3">RANDOM.ORG also offers an <a class="external" href="https://www.random.org/integer-sets/" target="_blank">Integer Set Generator</a>, which generates sets of unique random integers. This is especially useful when selecting a sample without replacement, since no individual will be selected more than once.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#simple-random-samples-7-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Using RANDOM.ORG"><a tabindex="-1" href="#simple-random-samples-7-5" title="Copy heading and permalink for Paragraphs: Using RANDOM.ORG" aria-label="Copy heading and permalink for Paragraphs: Using RANDOM.ORG">🔗</a></div>
+</section>
+<figure class="figure figure-like" id="fig-srs-random-org"><div class="image-box" style="width: 75%; margin-left: 12.5%; margin-right: 12.5%;"><img src="external/random-org-integer-set.png" class="contained" alt="Screenshot of RANDOM.ORG’s Integer Set Generator showing the settings for generating a set of unique random integers."></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Using RANDOM.ORG’s Integer Set Generator<div class="autopermalink" aria-hidden="true" data-description="Figure 1.3.5"><a tabindex="-1" href="#fig-srs-random-org" title="Copy heading and permalink for Figure 1.3.5" aria-label="Copy heading and permalink for Figure 1.3.5">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Generating Random Numbers"><a tabindex="-1" href="#simple-random-samples-7" title="Copy heading and permalink for Paragraphs: Generating Random Numbers" aria-label="Copy heading and permalink for Paragraphs: Generating Random Numbers">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3.1: Simple Random Samples"><a tabindex="-1" href="#simple-random-samples" title="Copy heading and permalink for Subsection 1.3.1: Simple Random Samples" aria-label="Copy heading and permalink for Subsection 1.3.1: Simple Random Samples">🔗</a></div>
+</section>
+<section class="subsection" id="stratified-samples">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Stratified Samples</span>
+</h2>
+<div class="para" id="stratified-samples-2">To choose a <dfn class="terminology">stratified sample</dfn>, divide the population into groups called <dfn class="terminology">strata</dfn>, take a simple random sample of proportionate size from each stratum, and combine them into one sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#stratified-samples-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="example-1-11" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Stratified Sample.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="example-1-11-2-1">If a company has 400 employees, 300 of them in its New York office and 100 in its Los Angeles office, then it might choose a stratified sample of 100 employees as follows:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-11-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<ol class="decimal" id="example-1-11-2-2">
+<li id="example-1-11-2-2-1">
+<div class="para" id="example-1-11-2-2-1-1">Group the employees into two strata: the New York office and the Los Angeles office.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-11-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#example-1-11-2-2-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="example-1-11-2-2-2">
+<div class="para" id="example-1-11-2-2-2-1">Choose a simple random sample of 75 employees from the New York office.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-11-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#example-1-11-2-2-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="example-1-11-2-2-3">
+<div class="para" id="example-1-11-2-2-3-1">Choose a simple random sample of 25 employees from the Los Angeles office.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-11-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#example-1-11-2-2-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="example-1-11-2-2-4">
+<div class="para" id="example-1-11-2-2-4-1">Combine the two simple random samples into a single sample of 100 employees.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-11-2-2-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#example-1-11-2-2-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+</ol> 
+<div class="para" id="example-1-11-2-3">Note that since the New York office has three times as many employees, we choose a SRS from the New York office which is three times as large as the one we choose from the Los Angeles office.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-11-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.1: Stratified Sample"><a tabindex="-1" href="#example-1-11" title="Copy heading and permalink for Example 1.3.1: Stratified Sample" aria-label="Copy heading and permalink for Example 1.3.1: Stratified Sample">🔗</a></div>
+</article></details>
+<figure class="figure figure-like" id="fig-stratified-sampling"><div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="external/stratified-sampling.png" class="contained" alt="A population divided into New York and Los Angeles office strata, with a proportional random sample selected from each group and combined into one sample."></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Stratified sampling<div class="autopermalink" aria-hidden="true" data-description="Figure 1.3.6"><a tabindex="-1" href="#fig-stratified-sampling" title="Copy heading and permalink for Figure 1.3.6" aria-label="Copy heading and permalink for Figure 1.3.6">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="stratified-samples-5">A stratified sample is random, but is not a simple random sample, since there are some groups of <span class="process-math">\(n\)</span> individuals which could not possibly be chosen as the sample. For instance, in the example above, it is not possible to choose as the sample 100 employees who all work in the same office. However, a stratified sample can be useful when you want to ensure appropriate representation from each of the strata in your sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#stratified-samples-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3.2: Stratified Samples"><a tabindex="-1" href="#stratified-samples" title="Copy heading and permalink for Subsection 1.3.2: Stratified Samples" aria-label="Copy heading and permalink for Subsection 1.3.2: Stratified Samples">🔗</a></div>
+</section>
+<section class="subsection" id="cluster-samples">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Cluster Samples</span>
+</h2>
+<div class="para" id="cluster-samples-2">To choose a <dfn class="terminology">cluster sample</dfn>, divide the population into groups called <dfn class="terminology">clusters</dfn> and then randomly select some of the clusters. All the members from these clusters are in the cluster sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cluster-samples-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="example-1-12" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Cluster Sample.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="example-1-12-2-1">If a company has employees working in 12 different offices, then it might choose a cluster sample of its employees as follows: choose a simple random sample of 4 out of the 12 offices; all employees working in those 4 offices become the sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-12-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.2: Cluster Sample"><a tabindex="-1" href="#example-1-12" title="Copy heading and permalink for Example 1.3.2: Cluster Sample" aria-label="Copy heading and permalink for Example 1.3.2: Cluster Sample">🔗</a></div>
+</article></details>
+<figure class="figure figure-like" id="fig-cluster-sampling"><div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;"><img src="external/cluster-sampling.png" class="contained" alt="A population divided into 12 offices, each containing nine employees. Four offices are randomly selected, and all employees in those offices are included in the sample."></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Cluster sampling<div class="autopermalink" aria-hidden="true" data-description="Figure 1.3.7"><a tabindex="-1" href="#fig-cluster-sampling" title="Copy heading and permalink for Figure 1.3.7" aria-label="Copy heading and permalink for Figure 1.3.7">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="cluster-samples-5">A cluster sample is not a simple random sample (although it is randomized), but may be useful in certain situations; for instance, in the example above, it may be logistically more feasible for the company to restrict the interviews of sample members to only a few offices, rather than having the operations of all of its offices disrupted.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cluster-samples-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3.3: Cluster Samples"><a tabindex="-1" href="#cluster-samples" title="Copy heading and permalink for Subsection 1.3.3: Cluster Samples" aria-label="Copy heading and permalink for Subsection 1.3.3: Cluster Samples">🔗</a></div>
+</section>
+<section class="subsection" id="systematic-samples">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Systematic Samples</span>
+</h2>
+<div class="para" id="systematic-samples-2">To choose a <dfn class="terminology">systematic sample</dfn>, randomly select a starting point and take every <span class="process-math">\(k\)</span>th piece of data from a listing of the population, looping back to the beginning of the list if needed.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#systematic-samples-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="example-1-13" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Systematic Sample.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="example-1-13-2-1">To conduct a phone survey based on the numbers listed in a phone book, you might choose a random starting point in the book, and call every 50th number listed until you have achieved the desired sample size. To survey the houses in a neighborhood door-to-door, you might pick a random starting point, then knock on the door of every 4th house.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-13-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.3: Systematic Sample"><a tabindex="-1" href="#example-1-13" title="Copy heading and permalink for Example 1.3.3: Systematic Sample" aria-label="Copy heading and permalink for Example 1.3.3: Systematic Sample">🔗</a></div>
+</article></details>
+<figure class="figure figure-like" id="fig-systematic-sampling"><div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;"><img src="external/systematic-sampling.png" class="contained" alt="A population of 20 numbered individuals. Starting with individual 3, every fourth individual is selected to form the sample: individuals 3, 7, 11, 15, and 19."></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.8<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Systematic sampling<div class="autopermalink" aria-hidden="true" data-description="Figure 1.3.8"><a tabindex="-1" href="#fig-systematic-sampling" title="Copy heading and permalink for Figure 1.3.8" aria-label="Copy heading and permalink for Figure 1.3.8">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="systematic-samples-5">Systematic sampling is frequently chosen because it is a simple method.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#systematic-samples-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3.4: Systematic Samples"><a tabindex="-1" href="#systematic-samples" title="Copy heading and permalink for Subsection 1.3.4: Systematic Samples" aria-label="Copy heading and permalink for Subsection 1.3.4: Systematic Samples">🔗</a></div>
+</section>
+<section class="subsection" id="non-random-sampling">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Non-Random Sampling Methods</span>
+</h2>
+<div class="para" id="non-random-sampling-2">Some sampling methods are not randomly determined. While these methods are fairly common, they should be used only with caution: non-random sampling greatly increases the likelihood of sampling bias.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#non-random-sampling-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="non-random-sampling-3">
+<dfn class="terminology">Convenience sampling</dfn> involves using results that are readily available or easy to gather. A <dfn class="terminology">self-selected sample</dfn> consists of those members of the population who choose to respond to a general invitation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#non-random-sampling-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="example-1-14" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Non-Random Sampling.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-1-14-2-1">
+<li id="example-1-14-2-1-1">
+<div class="para" id="example-1-14-2-1-1-1">A computer store conducts a marketing study by interviewing potential customers who happen to be in the store browsing through the available software. This is a convenience sample, and is likely to skew the results: people who are already in the store are more likely than the rest of the population to be aware of the store’s marketing efforts.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-14-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-1-14-2-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="example-1-14-2-1-2">
+<div class="para" id="example-1-14-2-1-2-1">A television show posts a phone number where members of the public can call in to participate in a survey. The people who call in will be a self-selected sample, and the results will almost certainly be biased: people with strong opinions on the subject of the survey will be much more likely to join the sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-14-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#example-1-14-2-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="example-1-14-2-1-3">
+<div class="para" id="example-1-14-2-1-3-1">You decide to choose a sample of students at your college by standing at the entrance to the dining hall and surveying the first 100 students to enter between 12:00 pm and 1:00 pm. This is a convenience sample, and will be biased: for instance, people who have class at that time, or who do not eat on campus, will not have the opportunity to be part of the sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-14-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#example-1-14-2-1-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.4: Non-Random Sampling"><a tabindex="-1" href="#example-1-14" title="Copy heading and permalink for Example 1.3.4: Non-Random Sampling" aria-label="Copy heading and permalink for Example 1.3.4: Non-Random Sampling">🔗</a></div>
+</article></details>
+<article class="activity project-like" id="activity-non-random-samples"><h3 class="heading">
+<span class="type">Activity</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="activity-non-random-samples-1-1">
+<div class="para">As a class, determine whether or not the following samples are representative. If they are not, discuss the reasons.</div>
+<ol class="decimal" id="activity-non-random-samples-1-1-1">
+<li id="activity-non-random-samples-1-1-1-1">
+<div class="para" id="activity-non-random-samples-1-1-1-1-1">To find the average GPA of all students in a university, use all honor students at the university as the sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-non-random-samples-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#activity-non-random-samples-1-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="activity-non-random-samples-1-1-1-2">
+<div class="para" id="activity-non-random-samples-1-1-1-2-1">To find out the most popular cereal among young people under the age of ten, stand outside a large supermarket for three hours and speak to every twentieth child under age ten who enters the supermarket.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-non-random-samples-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#activity-non-random-samples-1-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="activity-non-random-samples-1-1-1-3">
+<div class="para" id="activity-non-random-samples-1-1-1-3-1">To find the average annual income of all adults in the United States, sample U.S. congressmen. Create a cluster sample by considering each state as a stratum (group). By using simple random sampling, select states to be part of the cluster. Then survey every U.S. congressman in the cluster.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-non-random-samples-1-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#activity-non-random-samples-1-1-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="activity-non-random-samples-1-1-1-4">
+<div class="para" id="activity-non-random-samples-1-1-1-4-1">To determine the proportion of people taking public transportation to work, survey 20 people in New York City. Conduct the survey by sitting in Central Park on a bench and interviewing every person who sits next to you.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-non-random-samples-1-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#activity-non-random-samples-1-1-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="activity-non-random-samples-1-1-1-5">
+<div class="para" id="activity-non-random-samples-1-1-1-5-1">To determine the average cost of a two-day stay in a hospital in Massachusetts, survey 100 hospitals across the state using simple random sampling.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-non-random-samples-1-1-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#activity-non-random-samples-1-1-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activity-non-random-samples-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Activity 1.3.5"><a tabindex="-1" href="#activity-non-random-samples" title="Copy heading and permalink for Activity 1.3.5" aria-label="Copy heading and permalink for Activity 1.3.5">🔗</a></div>
+</article>
+<details id="example-1-15" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Identifying Sampling Methods.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="example-1-15-2-1">
+<div class="para">A study is done to determine the average tuition that San Jose State undergraduate students pay per semester. Each student in the following samples is asked how much tuition he or she paid for the Fall semester. What is the type of sampling in each case?</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-1-15-2-1-1">
+<li id="example-1-15-2-1-1-1">
+<div class="para" id="example-1-15-2-1-1-1-1">A sample of 100 undergraduate San Jose State students is taken by organizing the students’ names by classification (freshman, sophomore, junior, or senior), and then selecting 25 students from each.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-15-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-1-15-2-1-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="example-1-15-2-1-1-2">
+<div class="para" id="example-1-15-2-1-1-2-1">A random number generator is used to select a student from the alphabetical listing of all undergraduate students in the Fall semester. Starting with that student, every 50th student is chosen until 75 students are included in the sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-15-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#example-1-15-2-1-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="example-1-15-2-1-1-3">
+<div class="para" id="example-1-15-2-1-1-3-1">A completely random method is used to select 75 students. Each undergraduate student in the fall semester has the same probability of being chosen at any stage of the sampling process.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-15-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#example-1-15-2-1-1-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+<li id="example-1-15-2-1-1-4">
+<div class="para" id="example-1-15-2-1-1-4-1">The freshman, sophomore, junior, and senior years are numbered one, two, three, and four, respectively. A random number generator is used to pick two of those years. All students in those two years are in the sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-15-2-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item d"><a tabindex="-1" href="#example-1-15-2-1-1-4" title="Copy heading and permalink for Item d" aria-label="Copy heading and permalink for Item d">🔗</a></div>
+</li>
+<li id="example-1-15-2-1-1-5">
+<div class="para" id="example-1-15-2-1-1-5-1">An administrative assistant is asked to stand in front of the library one Wednesday and to ask the first 100 undergraduate students he encounters what they paid for tuition the Fall semester. Those 100 students are the sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-15-2-1-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item e"><a tabindex="-1" href="#example-1-15-2-1-1-5" title="Copy heading and permalink for Item e" aria-label="Copy heading and permalink for Item e">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-15-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="example-1-15-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="example-1-15-3-1">(a) stratified; (b) systematic; (c) simple random; (d) cluster; (e) convenience<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-15-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.6.1"><a tabindex="-1" href="#example-1-15-3" title="Copy heading and permalink for Solution 1.3.6.1" aria-label="Copy heading and permalink for Solution 1.3.6.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.6: Identifying Sampling Methods"><a tabindex="-1" href="#example-1-15" title="Copy heading and permalink for Example 1.3.6: Identifying Sampling Methods" aria-label="Copy heading and permalink for Example 1.3.6: Identifying Sampling Methods">🔗</a></div>
+</article></details>
+<details id="try-it-1-7" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para" id="try-it-1-7-1-1">You are going to use the random number generator to generate different types of samples from the data. This table displays six sets of quiz scores (each out of 10 points) for an elementary statistics class.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="table table-like" id="table-quiz-scores"><figcaption><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.9<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Table 1.3.9"><a tabindex="-1" href="#table-quiz-scores" title="Copy heading and permalink for Table 1.3.9" aria-label="Copy heading and permalink for Table 1.3.9">🔗</a></div></figcaption><div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Quiz 1</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Quiz 2</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Quiz 3</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Quiz 4</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Quiz 5</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Quiz 6</th>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">5</td>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">3</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines">5</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">6</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">6</td>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">5</td>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">4</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">7</td>
+</tr>
+</table></div>
+</figure> 
+<div class="para logical" id="try-it-1-7-1-3">
+<div class="para">Use a random number generator to pick samples.</div>
+<ol class="decimal" id="try-it-1-7-1-3-1">
+<li id="try-it-1-7-1-3-1-1">
+<div class="para logical" id="try-it-1-7-1-3-1-1-1">
+<div class="para">Create a stratified sample, with the columns as the strata. Pick three quiz scores randomly from each column.</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="try-it-1-7-1-3-1-1-1-1">
+<li id="try-it-1-7-1-3-1-1-1-1-1">
+<div class="para" id="try-it-1-7-1-3-1-1-1-1-1-1">Label the rows 1 through 10.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1.a"><a tabindex="-1" href="#try-it-1-7-1-3-1-1-1-1-1" title="Copy heading and permalink for Item 1.a" aria-label="Copy heading and permalink for Item 1.a">🔗</a></div>
+</li>
+<li id="try-it-1-7-1-3-1-1-1-1-2">
+<div class="para" id="try-it-1-7-1-3-1-1-1-1-2-1">For each column, use either your calculator or Excel to randomly choose three entries in the column, and record their scores.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1.b"><a tabindex="-1" href="#try-it-1-7-1-3-1-1-1-1-2" title="Copy heading and permalink for Item 1.b" aria-label="Copy heading and permalink for Item 1.b">🔗</a></div>
+</li>
+<li id="try-it-1-7-1-3-1-1-1-1-3">
+<div class="para" id="try-it-1-7-1-3-1-1-1-1-3-1">Those 18 quiz scores are a stratified sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-1-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1.c"><a tabindex="-1" href="#try-it-1-7-1-3-1-1-1-1-3" title="Copy heading and permalink for Item 1.c" aria-label="Copy heading and permalink for Item 1.c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#try-it-1-7-1-3-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="try-it-1-7-1-3-1-2">
+<div class="para logical" id="try-it-1-7-1-3-1-2-1">
+<div class="para">Create a cluster sample by randomly picking two of the columns.</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="try-it-1-7-1-3-1-2-1-1">
+<li id="try-it-1-7-1-3-1-2-1-1-1">
+<div class="para" id="try-it-1-7-1-3-1-2-1-1-1-1">Use either your calculator or Excel to randomly choose two numbers from 1 to 6.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2.a"><a tabindex="-1" href="#try-it-1-7-1-3-1-2-1-1-1" title="Copy heading and permalink for Item 2.a" aria-label="Copy heading and permalink for Item 2.a">🔗</a></div>
+</li>
+<li id="try-it-1-7-1-3-1-2-1-1-2">
+<div class="para" id="try-it-1-7-1-3-1-2-1-1-2-1">The 12 quiz scores in those two columns are the cluster sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2.b"><a tabindex="-1" href="#try-it-1-7-1-3-1-2-1-1-2" title="Copy heading and permalink for Item 2.b" aria-label="Copy heading and permalink for Item 2.b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#try-it-1-7-1-3-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="try-it-1-7-1-3-1-3">
+<div class="para logical" id="try-it-1-7-1-3-1-3-1">
+<div class="para">Create a simple random sample of 15 quiz scores.</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="try-it-1-7-1-3-1-3-1-1">
+<li id="try-it-1-7-1-3-1-3-1-1-1">
+<div class="para" id="try-it-1-7-1-3-1-3-1-1-1-1">Label the quiz scores in the table from 1 through 60.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-3-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3.a"><a tabindex="-1" href="#try-it-1-7-1-3-1-3-1-1-1" title="Copy heading and permalink for Item 3.a" aria-label="Copy heading and permalink for Item 3.a">🔗</a></div>
+</li>
+<li id="try-it-1-7-1-3-1-3-1-1-2">
+<div class="para" id="try-it-1-7-1-3-1-3-1-1-2-1">Use your calculator or Excel to randomly choose fifteen numbers from 1 to 60.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-3-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3.b"><a tabindex="-1" href="#try-it-1-7-1-3-1-3-1-1-2" title="Copy heading and permalink for Item 3.b" aria-label="Copy heading and permalink for Item 3.b">🔗</a></div>
+</li>
+<li id="try-it-1-7-1-3-1-3-1-1-3">
+<div class="para" id="try-it-1-7-1-3-1-3-1-1-3-1">Those 15 quiz scores are the simple random sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-3-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3.c"><a tabindex="-1" href="#try-it-1-7-1-3-1-3-1-1-3" title="Copy heading and permalink for Item 3.c" aria-label="Copy heading and permalink for Item 3.c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#try-it-1-7-1-3-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="try-it-1-7-1-3-1-4">
+<div class="para logical" id="try-it-1-7-1-3-1-4-1">
+<div class="para">Create a systematic sample of 12 quiz scores.</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="try-it-1-7-1-3-1-4-1-1">
+<li id="try-it-1-7-1-3-1-4-1-1-1">
+<div class="para" id="try-it-1-7-1-3-1-4-1-1-1-1">Label the quiz scores in the table from 1 through 60.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-4-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4.a"><a tabindex="-1" href="#try-it-1-7-1-3-1-4-1-1-1" title="Copy heading and permalink for Item 4.a" aria-label="Copy heading and permalink for Item 4.a">🔗</a></div>
+</li>
+<li id="try-it-1-7-1-3-1-4-1-1-2">
+<div class="para" id="try-it-1-7-1-3-1-4-1-1-2-1">Use your calculator or Excel to randomly choose a number from 1 to 60. Record the matching quiz score for your sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-4-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4.b"><a tabindex="-1" href="#try-it-1-7-1-3-1-4-1-1-2" title="Copy heading and permalink for Item 4.b" aria-label="Copy heading and permalink for Item 4.b">🔗</a></div>
+</li>
+<li id="try-it-1-7-1-3-1-4-1-1-3">
+<div class="para" id="try-it-1-7-1-3-1-4-1-1-3-1">From that starting point, include every tenth quiz score in your sample until you have 12 of them. If you reach the end of the table, wrap around and continue counting from the beginning.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-4-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4.c"><a tabindex="-1" href="#try-it-1-7-1-3-1-4-1-1-3" title="Copy heading and permalink for Item 4.c" aria-label="Copy heading and permalink for Item 4.c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#try-it-1-7-1-3-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-7-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 1.3.7"><a tabindex="-1" href="#try-it-1-7" title="Copy heading and permalink for Checkpoint 1.3.7" aria-label="Copy heading and permalink for Checkpoint 1.3.7">🔗</a></div>
+</article></details>
+<details id="example-1-16" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Identifying Sampling Methods.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="example-1-16-2-1">
+<div class="para">Determine the type of sampling used (simple random, stratified, systematic, cluster, or convenience).</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-1-16-2-1-1">
+<li id="example-1-16-2-1-1-1">
+<div class="para" id="example-1-16-2-1-1-1-1">A soccer coach selects six players from a group of boys aged eight to ten, seven players from a group of boys aged 11 to 12, and three players from a group of boys aged 13 to 14 to form a recreation soccer team.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-16-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-1-16-2-1-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="example-1-16-2-1-1-2">
+<div class="para" id="example-1-16-2-1-1-2-1">A pollster interviews all human resource personnel in five different high-tech companies.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-16-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#example-1-16-2-1-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="example-1-16-2-1-1-3">
+<div class="para" id="example-1-16-2-1-1-3-1">A high school educational researcher interviews 50 high school female teachers and 50 high school male teachers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-16-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#example-1-16-2-1-1-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+<li id="example-1-16-2-1-1-4">
+<div class="para" id="example-1-16-2-1-1-4-1">A medical researcher interviews every third cancer patient from a list of cancer patients at a local hospital.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-16-2-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item d"><a tabindex="-1" href="#example-1-16-2-1-1-4" title="Copy heading and permalink for Item d" aria-label="Copy heading and permalink for Item d">🔗</a></div>
+</li>
+<li id="example-1-16-2-1-1-5">
+<div class="para" id="example-1-16-2-1-1-5-1">A high school counselor uses a computer to generate 50 random numbers and then picks students whose names correspond to the numbers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-16-2-1-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item e"><a tabindex="-1" href="#example-1-16-2-1-1-5" title="Copy heading and permalink for Item e" aria-label="Copy heading and permalink for Item e">🔗</a></div>
+</li>
+<li id="example-1-16-2-1-1-6">
+<div class="para" id="example-1-16-2-1-1-6-1">A student interviews classmates in his algebra class to determine how many pairs of jeans a student owns, on the average.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-16-2-1-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item f"><a tabindex="-1" href="#example-1-16-2-1-1-6" title="Copy heading and permalink for Item f" aria-label="Copy heading and permalink for Item f">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-16-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="example-1-16-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="example-1-16-3-1">(a) stratified; (b) cluster; (c) stratified; (d) systematic; (e) simple random; (f) convenience<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-16-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.8.1"><a tabindex="-1" href="#example-1-16-3" title="Copy heading and permalink for Solution 1.3.8.1" aria-label="Copy heading and permalink for Solution 1.3.8.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.8: Identifying Sampling Methods"><a tabindex="-1" href="#example-1-16" title="Copy heading and permalink for Example 1.3.8: Identifying Sampling Methods" aria-label="Copy heading and permalink for Example 1.3.8: Identifying Sampling Methods">🔗</a></div>
+</article></details>
+<details id="try-it-1-8" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para" id="try-it-1-8-1-1">Determine the type of sampling used (simple random, stratified, systematic, cluster, or convenience): A high school principal polls 50 freshmen, 50 sophomores, 50 juniors, and 50 seniors regarding policy changes for after-school activities.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 1.3.9"><a tabindex="-1" href="#try-it-1-8" title="Copy heading and permalink for Checkpoint 1.3.9" aria-label="Copy heading and permalink for Checkpoint 1.3.9">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3.5: Non-Random Sampling Methods"><a tabindex="-1" href="#non-random-sampling" title="Copy heading and permalink for Subsection 1.3.5: Non-Random Sampling Methods" aria-label="Copy heading and permalink for Subsection 1.3.5: Non-Random Sampling Methods">🔗</a></div>
+</section>
+<section class="subsection" id="sampling-with-replacement">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Sampling With and Without Replacement</span>
+</h2>
+<div class="para" id="sampling-with-replacement-2">True random sampling is done with replacement. That is, once a member is picked, that member goes back into the population and thus may be chosen more than once. However, for practical reasons, in most populations, simple random sampling is done without replacement. Surveys are typically done without replacement. That is, a member of the population may be chosen only once.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sampling-with-replacement-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sampling-with-replacement-3">Most samples are taken from large populations and the sample tends to be small in comparison to the population. Since this is the case, sampling without replacement is approximately the same as sampling with replacement because the chance of picking the same individual more than once with replacement is very low.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sampling-with-replacement-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sampling-with-replacement-4">In a college with 10,000 students, suppose you want to pick a sample of 1,000 students randomly for a survey. For any particular sample of 1,000, if you are sampling with replacement, the chance of picking the first person is 1,000 out of 10,000 (0.1000); the chance of picking a different second person for this sample is 999 out of 10,000 (0.0999); the chance of picking the same person again is 1 out of 10,000 (very low).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sampling-with-replacement-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sampling-with-replacement-5">If you are sampling without replacement, the chance of picking the first person for any particular sample is 1,000 out of 10,000 (0.1000); the chance of picking a different second person is 999 out of 9,999 (0.0999); you do not replace the first person before picking the next person.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sampling-with-replacement-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sampling-with-replacement-6">Compare the fractions <span class="process-math">\(\frac{999}{10,000}\)</span> and <span class="process-math">\(\frac{999}{9,999}\text{.}\)</span> They are extremely close: to four decimal places, these numbers are equivalent (0.0999). Because the two are so close, there is minimal practical difference in sampling with or without replacement in this situation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sampling-with-replacement-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sampling-with-replacement-7">Sampling without replacement instead of sampling with replacement becomes a mathematical issue only when the population is small. For example, if the population is 25 people, the sample is ten, and you are sampling with replacement for any particular sample, then the chance of picking the first person is ten out of 25, and the chance of picking a different second person is nine out of 25 (you replace the first person).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sampling-with-replacement-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sampling-with-replacement-8">If you sample without replacement, then the chance of picking the first person is ten out of 25, and then the chance of picking the second person (who is different) is nine out of 24 (since the first person is no longer a possibility). Compare the fractions <span class="process-math">\(\frac{9}{25}\)</span> and <span class="process-math">\(\frac{9}{24}\text{.}\)</span> To four decimal places, <span class="process-math">\(\frac{9}{25}=0.3600\)</span> and <span class="process-math">\(\frac{9}{24}=0.3750\text{.}\)</span> These numbers are not equivalent; hence, there is a noticeable difference in probabilities between the two sampling methods.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sampling-with-replacement-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3.6: Sampling With and Without Replacement"><a tabindex="-1" href="#sampling-with-replacement" title="Copy heading and permalink for Subsection 1.3.6: Sampling With and Without Replacement" aria-label="Copy heading and permalink for Subsection 1.3.6: Sampling With and Without Replacement">🔗</a></div>
+</section>
+<section class="subsection" id="variation-in-sampling">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Variation in Sampling</span>
+</h2>
+<div class="para" id="variation-in-sampling-2">If we were to examine two samples representing the same population, even if we used random sampling methods for the samples, they would not be exactly the same. Just as there is variation in data, there is variation in samples. As you become accustomed to sampling, the variability will begin to seem natural.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#variation-in-sampling-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="example-1-17" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Variation in Samples.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="example-1-17-2-1">Suppose a college has 10,000 part-time students (the population). We are interested in the average amount of money a part-time student spends on books in the fall term. Asking all 10,000 students is an almost impossible task.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="example-1-17-2-2">Suppose we take two different samples. First, we take a convenience sample of ten students from an engineering class. Engineering students often need expensive textbooks and specialized course materials. The amount of money they spend on books is as follows:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="displaymath process-math" id="example-1-17-2-3">
+\begin{gather*}
+\$280\quad \$245\quad \$320\quad \$195\quad
+\$275\quad \$350\quad \$225\quad \$310\quad
+\$180\quad \$290
+\end{gather*}
+</div>
+<div class="para" id="example-1-17-2-4">The second sample is taken using a list of English majors and selecting every fifth student on the list, for a total of ten students. Their textbook costs are generally lower than those of engineering students. They spend:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="displaymath process-math" id="example-1-17-2-5">
+\begin{gather*}
+\$50\quad \$40\quad \$36\quad \$15\quad
+\$50\quad \$100\quad \$40\quad \$53\quad
+\$22\quad \$22
+\end{gather*}
+</div>
+<div class="para" id="example-1-17-2-6">It is unlikely that any student is in both samples.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-1-17-2-7">
+<li id="example-1-17-2-7-1">
+<div class="para" id="example-1-17-2-7-1-1">Do you think that either of these samples is representative of (or is characteristic of) the entire 10,000 part-time student population?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-2-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-1-17-2-7-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="example-1-17-2-7-2">
+<div class="para" id="example-1-17-2-7-2-1">Is it wise to use the results to describe the entire population?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-2-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#example-1-17-2-7-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol> 
+<div class="para" id="example-1-17-2-8">Now, suppose we take a third sample. We choose ten different part-time students from the disciplines of chemistry, math, English, psychology, sociology, history, nursing, physical education, art, and early childhood development. (We assume that these are the only disciplines in which part-time students at the college are enrolled and that an equal number of part-time students are enrolled in each of the disciplines.) Each student is chosen using simple random sampling. Using a calculator, random numbers are generated and a student from a particular discipline is selected if he or she has a corresponding number. The students spend the following amounts:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="displaymath process-math" id="example-1-17-2-9">
+\begin{gather*}
+\$180\quad \$50\quad \$150\quad \$85\quad
+\$260\quad \$75\quad \$180\quad \$200\quad
+\$200\quad \$150
+\end{gather*}
+</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-1-17-2-10">
+<li id="example-1-17-2-10-1">
+<div class="para" id="example-1-17-2-10-1-1">Is the sample biased?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-2-10-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-1-17-2-10-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+</ol> 
+<div class="para" id="example-1-17-2-11">Students often ask if it is "good enough" to take a sample, instead of surveying the entire population. If the survey is done well, the answer is yes.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-2-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="example-1-17-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-1-17-3-1">
+<li id="example-1-17-3-1-1">
+<div class="para" id="example-1-17-3-1-1-1">No. The first sample consists of engineering students, who often need expensive textbooks and specialized course materials. They are likely to spend more than the average part-time student on books.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="example-1-17-3-1-1-2">The second sample consists of English majors, whose textbook costs are generally lower than those of engineering students. They are likely to spend less than the average part-time student on books. Both samples are biased because they represent students from particular majors rather than the entire population. Also, in both cases, not all students have a chance to be in either sample.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-3-1-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-1-17-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="example-1-17-3-1-2">
+<div class="para" id="example-1-17-3-1-2-1">No. For these samples, each member of the population did not have an equally likely chance of being chosen.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#example-1-17-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="example-1-17-3-1-3">
+<div class="para" id="example-1-17-3-1-3-1">The sample is unbiased, but a larger sample would be recommended to increase the likelihood that the sample will be close to representative of the population. However, for a biased sampling technique, even a large sample runs the risk of not being representative of the population.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-1-17-3-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#example-1-17-3-1-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.10.1"><a tabindex="-1" href="#example-1-17-3" title="Copy heading and permalink for Solution 1.3.10.1" aria-label="Copy heading and permalink for Solution 1.3.10.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.10: Variation in Samples"><a tabindex="-1" href="#example-1-17" title="Copy heading and permalink for Example 1.3.10: Variation in Samples" aria-label="Copy heading and permalink for Example 1.3.10: Variation in Samples">🔗</a></div>
+</article></details>
+<details id="try-it-1-9" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.11</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para" id="try-it-1-9-1-1">A local radio station has a fan base of 20,000 listeners. The station wants to know if its audience would prefer more music or more talk shows. Asking all 20,000 listeners is an almost impossible task. The station uses convenience sampling and surveys the first 200 people they meet at one of the station’s music concert events. 24 people said they’d prefer more talk shows, and 176 people said they’d prefer more music.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="try-it-1-9-1-2">Do you think that this sample is representative of (or is characteristic of) the entire 20,000 listener population?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#try-it-1-9-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 1.3.11"><a tabindex="-1" href="#try-it-1-9" title="Copy heading and permalink for Checkpoint 1.3.11" aria-label="Copy heading and permalink for Checkpoint 1.3.11">🔗</a></div>
+</article></details>
+<div class="para" id="variation-in-sampling-5">Two or more samples from the same population, taken randomly, and having close to the same characteristics of the population will likely be different from each other. Suppose Doreen and Jung both decide to study the average amount of time students at their colleges sleep each night. Doreen and Jung each take samples of 500 students. Doreen uses systematic sampling and Jung uses cluster sampling. Doreen’s sample will be different from Jung’s sample. Even if Doreen and Jung used the same sampling method, in all likelihood their samples would be different. Neither would be wrong, however. Think about what contributes to making Doreen’s and Jung’s samples different.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#variation-in-sampling-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="variation-in-sampling-6">If Doreen and Jung took larger samples (i.e., the number of data values is increased), their sample results (the average amount of time a student sleeps) might be closer to the actual population average. But still, their samples would be, in all likelihood, different from each other. This variability in samples cannot be stressed enough.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#variation-in-sampling-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="variation-in-sampling-7">The size of a sample (often called the number of observations) is important. The examples you have seen in this book so far have been small. Samples of only a few hundred observations, or even smaller, are sufficient for many purposes. In polling, samples that are from 1,200 to 1,500 observations are considered large enough and good enough if the survey is random and is well done. You will learn why when you study confidence intervals.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#variation-in-sampling-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="variation-in-sampling-8">Be aware that even large samples can be biased. For example, call-in surveys are invariably biased, being based on self-selected samples.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#variation-in-sampling-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3.7: Variation in Sampling"><a tabindex="-1" href="#variation-in-sampling" title="Copy heading and permalink for Subsection 1.3.7: Variation in Sampling" aria-label="Copy heading and permalink for Subsection 1.3.7: Variation in Sampling">🔗</a></div>
+</section>
+<section class="subsection" id="issues-related-to-sampling">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Issues Related to Sampling</span>
+</h2>
+<div class="para" id="issues-related-to-sampling-2">When you analyze data, it is important to be aware of <dfn class="terminology">sampling errors</dfn> and <dfn class="terminology">nonsampling errors</dfn>. The actual process of sampling causes sampling errors. For example, the sample may not be large enough. Factors not related to the sampling process cause nonsampling errors. A defective counting device can cause a nonsampling error.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="issues-related-to-sampling-3">In reality, a sample will never be exactly representative of the population, so there will always be some sampling error. As a rule, the larger the sample, the smaller the sampling error.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="issues-related-to-sampling-4">In statistics, <dfn class="terminology">sampling bias</dfn> is created when a sample is collected from a population and some members of the population are not as likely to be chosen as others. Remember, each member of the population should have an equally likely chance of being chosen. When sampling bias occurs, incorrect conclusions may be drawn about the population being studied.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<section class="paragraphs" id="issues-related-to-sampling-5"><h3 class="heading"><span class="title">Critical Evaluation.</span></h3>
+<div class="para" id="issues-related-to-sampling-5-2">We need to evaluate the statistical studies we read about critically and analyze them before accepting the results of the studies. Common problems to be aware of include:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-5-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ul class="disc" id="issues-related-to-sampling-5-3">
+<li id="issues-related-to-sampling-5-3-1">
+<div class="para" id="issues-related-to-sampling-5-3-1-1">
+<dfn class="terminology">Problems with samples:</dfn> A sample must be representative of the population. A sample that is not representative of the population is biased. Biased samples that are not representative of the population give results that are inaccurate and not valid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-5-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#issues-related-to-sampling-5-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="issues-related-to-sampling-5-3-2">
+<div class="para" id="issues-related-to-sampling-5-3-2-1">
+<dfn class="terminology">Self-selected samples:</dfn> Responses only by people who choose to respond, such as call-in surveys, are often unreliable.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-5-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#issues-related-to-sampling-5-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="issues-related-to-sampling-5-3-3">
+<div class="para" id="issues-related-to-sampling-5-3-3-1">
+<dfn class="terminology">Sample size issues:</dfn> Samples that are too small may be unreliable. Larger samples are better, if possible. In some situations, having small samples is unavoidable and can still be used to draw conclusions. Examples include crash testing cars or medical testing for rare conditions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-5-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#issues-related-to-sampling-5-3-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="issues-related-to-sampling-5-3-4">
+<div class="para" id="issues-related-to-sampling-5-3-4-1">
+<dfn class="terminology">Undue influence:</dfn> Collecting data or asking questions in a way that influences the response.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-5-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#issues-related-to-sampling-5-3-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="issues-related-to-sampling-5-3-5">
+<div class="para" id="issues-related-to-sampling-5-3-5-1">
+<dfn class="terminology">Non-response or refusal of subject to participate:</dfn> The collected responses may no longer be representative of the population. Often, people with strong positive or negative opinions may answer surveys, which can affect the results.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-5-3-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#issues-related-to-sampling-5-3-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="issues-related-to-sampling-5-3-6">
+<div class="para" id="issues-related-to-sampling-5-3-6-1">
+<dfn class="terminology">Causality:</dfn> A relationship between two variables does not mean that one causes the other to occur. They may be related (correlated) because of their relationship through a different variable.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-5-3-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#issues-related-to-sampling-5-3-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="issues-related-to-sampling-5-3-7">
+<div class="para" id="issues-related-to-sampling-5-3-7-1">
+<dfn class="terminology">Self-funded or self-interest studies:</dfn> A study performed by a person or organization in order to support their own claim. Is the study impartial? Read the study carefully to evaluate the work. Do not automatically assume that the study is good, but do not automatically assume the study is bad either. Evaluate it on its merits and the work done.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-5-3-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#issues-related-to-sampling-5-3-7" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="issues-related-to-sampling-5-3-8">
+<div class="para" id="issues-related-to-sampling-5-3-8-1">
+<dfn class="terminology">Misleading use of data:</dfn> Improperly displayed graphs, incomplete data, or lack of context.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-5-3-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#issues-related-to-sampling-5-3-8" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="issues-related-to-sampling-5-3-9">
+<div class="para" id="issues-related-to-sampling-5-3-9-1">
+<dfn class="terminology">Confounding:</dfn> When the effects of multiple factors on a response cannot be separated. Confounding makes it difficult or impossible to draw valid conclusions about the effect of each factor.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#issues-related-to-sampling-5-3-9-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#issues-related-to-sampling-5-3-9" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Critical Evaluation"><a tabindex="-1" href="#issues-related-to-sampling-5" title="Copy heading and permalink for Paragraphs: Critical Evaluation" aria-label="Copy heading and permalink for Paragraphs: Critical Evaluation">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3.8: Issues Related to Sampling"><a tabindex="-1" href="#issues-related-to-sampling" title="Copy heading and permalink for Subsection 1.3.8: Issues Related to Sampling" aria-label="Copy heading and permalink for Subsection 1.3.8: Issues Related to Sampling">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 1.3: Sampling"><a tabindex="-1" href="#sampling" title="Copy heading and permalink for Section 1.3: Sampling" aria-label="Copy heading and permalink for Section 1.3: Sampling">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="data-sampling-variation.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="frequency-tables.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>
